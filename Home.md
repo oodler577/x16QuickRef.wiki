@@ -15,6 +15,6 @@
 | Create a file                        |                             |                            |
 |                                      |                             |                            |
 | **Networking Action**                | **Command**                 |                            |
-| Configure wifi                       | at+config via ROMTERM.PRG   |                            |
-| E.g., Connect to a BBS               | adt"vert.synchro.net"       |                            |
-| E.g., Connect to telnet              | adt"213.136.8.188"          |                            |
+| Configure wifi                       | at+config via ROMTERM.PRG   |  networking not supported  |
+| E.g., Connect to a BBS               | adt"vert.synchro.net"       |  networking not supported  |
+| E.g., Connect to telnet              | adt"213.136.8.188"          |  networking not supported  |
