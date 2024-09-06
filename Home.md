@@ -10,4 +10,9 @@
 | Load PROGRAM to RUN                  | /PROGRAM                    |                            |
 | Change directory                     | @CD:path/to/directory       |                            |
 | Change directory "up" one level      | @CD:..                      |                            |
-
+| Delete a file                        |                             |                            |
+| Copy a file                          |                             |                            |
+| Create a file                        |                             |                            |
+|                                      |                             |                            |
+|                                      |                             |                            |
+|                                      |                             |                            |
