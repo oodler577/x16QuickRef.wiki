@@ -1,7 +1,7 @@
 | **Action**                           | **Real Hardware Key Combo** | **Emulator Key Combo**     |
 |--------------------------------------|-----------------------------|----------------------------|
 | Hard Reset Machine                   | CTRL+ALT+DELETE             | OSKEY+R                    |
-| Break Program                        | CTRL+ALT+PrintScreen        | OSKEY+R                    |
+| Break a Running Program              | CTRL+ALT+PrintScreen        | OSKEY+R                    |
 | Reload Previous Program              | OLD                         |                            |
 | Run once in memory                   | NEW                         |                            |
 |                                      |                             |                            |
